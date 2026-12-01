@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service Status</title>
+  <meta name="description" content="Live uptime and latency for monitored services, updated every 10 minutes by GitHub Actions.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Service status</h1>
+      <p class="muted">Checked every 10 minutes by GitHub Actions &middot; <span id="updated">loading&hellip;</span></p>
+    </header>
+
+    <section id="banner" class="banner" aria-live="polite">Loading status&hellip;</section>
+
+    <section id="sites" aria-label="Monitored services"></section>
+
+    <section>
+      <h2>Recent incidents</h2>
+      <ul id="incidents" class="incidents"></ul>
+    </section>
+
+    <footer class="muted">
+      No servers, no database: checks run in <a href="https://github.com/dhramns/uptime-status-page">GitHub Actions</a>,
+      results are committed to git, and this page is served by GitHub Pages.
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

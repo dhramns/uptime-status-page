@@ -1,0 +1,24 @@
+# Sites to monitor. Checked every 10 minutes by .github/workflows/uptime.yml
+#   name:          shown on the page (must be unique)
+#   url:           what to request
+#   expect_status: HTTP status that counts as "up" (default 200)
+#   keyword:       optional text that must appear in the response body
+#   timeout:       seconds (default 10)
+sites:
+  - name: GitHub
+    url: https://github.com
+    keyword: GitHub
+
+  - name: Azure Status
+    url: https://azure.status.microsoft/en-gb/status
+
+  - name: AWS Health Dashboard
+    url: https://health.aws.amazon.com/health/status
+
+  - name: Cloudflare
+    url: https://www.cloudflare.com
+
+  # Add your own services, e.g. the serverless URL shortener health check:
+  # - name: URL Shortener API
+  #   url: https://<api-id>.execute-api.eu-west-2.amazonaws.com/health
+  #   keyword: '"ok"'
